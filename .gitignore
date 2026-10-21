@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+ai_advisor/apikey.txt
+
+# Spark
+spark-warehouse/
+metastore_db/
+*.log
+spark/run/
+spark/logs/
+spark/work/
+
+# Generated ETL data
+data/processed/
+data/quarantine/
+data/warehouse/
+data/models/
+data/cache/
+
+# Large raw datasets
+# Uncomment if you don't want to push the CSV datasets to GitHub
+data/raw/*.csv
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build/package files
+build/
+dist/
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node / React
+node_modules/
+frontend/.env
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# Test / coverage artefacts
+.pytest_cache/
+.ruff_cache/

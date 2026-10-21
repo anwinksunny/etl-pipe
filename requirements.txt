@@ -1,0 +1,24 @@
+# --- Distributed ETL -------------------------------------------------------
+pyspark==4.2.0
+py4j==0.10.9.9
+
+# --- Columnar / tabular processing ----------------------------------------
+pandas>=2.2
+numpy>=1.26
+pyarrow>=17.0
+
+# --- Machine learning ------------------------------------------------------
+scikit-learn>=1.5
+joblib>=1.4
+# Optional: pip install xgboost  (the trainer falls back to Random Forest)
+
+# --- Backend API -----------------------------------------------------------
+fastapi>=0.115
+uvicorn[standard]>=0.30
+httpx>=0.27
+python-dotenv>=1.0
+
+# --- Storage ---------------------------------------------------------------
+psycopg[binary]>=3.2     # PostgreSQL (preferred relational backend)
+pymongo>=4.8             # MongoDB (AI reports, logs)
+# SQLite (shipped with Python) and a JSON document store are the offline fallbacks
